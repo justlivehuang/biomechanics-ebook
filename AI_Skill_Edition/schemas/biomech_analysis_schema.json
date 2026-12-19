@@ -1,0 +1,76 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Biomechanics Dual-Read Structured Analysis Output Schema",
+  "version": "1.0",
+  "type": "object",
+  "required": [
+    "problem_type",
+    "coordinate_system",
+    "fbd_forces",
+    "equations_and_steps",
+    "numerical_results",
+    "bme_clinical_insight",
+    "self_audit_passed"
+  ],
+  "properties": {
+    "problem_type": {
+      "type": "string",
+      "enum": [
+        "Statics_FBD",
+        "Lever_MA",
+        "Anthropometry",
+        "Inverse_Dynamics",
+        "FEA_Workflow",
+        "Tissue_Stress_Strain",
+        "Moment_of_Inertia",
+        "Stress_Shielding",
+        "Cartilage_Viscoelasticity",
+        "Tendon_Ligament_Mechanics",
+        "Muscle_Hill_PCSA",
+        "Shoulder_Force_Couple",
+        "Shoulder_RTSA_Statics",
+        "Elbow_Statics_JRF",
+        "Forearm_IOM_Load",
+        "Hand_Pinch_Amplification",
+        "Pulley_Bowstringing",
+        "Carpal_Tunnel_Ergonomics",
+        "Spine_Lifting_Statics",
+        "Cervical_Text_Neck",
+        "Hip_Single_Leg_Cane",
+        "THA_Offset_Mechanics",
+        "Knee_OKC_CKC_PFJ_ACL",
+        "Knee_Kicking_Dynamics",
+        "Ankle_Tiptoe_Statics",
+        "Foot_Windlass_Pressure",
+        "Gait_Spatiotemporal_Power",
+        "Pathological_Gait_AFO",
+        "Posture_Stoop_HighHeel",
+        "STS_Ergonomics_Pressure"
+      ]
+    },
+    "coordinate_system": {
+      "type": "string"
+    },
+    "anthropometry_source": {
+      "type": "string"
+    },
+    "fbd_forces": {
+      "type": "array",
+      "items": {
+        "type": "object"
+      }
+    },
+    "equations_and_steps": {
+      "type": "string"
+    },
+    "numerical_results": {
+      "type": "object"
+    },
+    "bme_clinical_insight": {
+      "type": "string"
+    },
+    "self_audit_passed": {
+      "type": "boolean"
+    }
+  }
+}

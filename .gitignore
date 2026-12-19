@@ -1,0 +1,10 @@
+# 嚴禁上傳原版受版權保護之教材與暫存檔
+001.原教材/
+*.docx
+*.pptx
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+_raw_temp.pdf
+_print_source.html
