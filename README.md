@@ -11,7 +11,7 @@
 | 閱讀／使用方式 | 入口連結 | 特色說明 |
 | :--- | :--- | :--- |
 | **📖 互動圖文教材入口網站（推薦）** | **[點此開啟 GitHub Pages 線上閱讀](https://justlivehuang.github.io/biomechanics-ebook/)** | 全 11 章離線單檔互動圖文網頁、章節即時搜尋篩選、103 張全彩高解析力學圖表，手機／平板／電腦皆可流暢閱讀。 |
-| **📄 完整 11 章 PDF 電子書** | **[生物力學_全11章完整電子書v0.1.pdf](./生物力學_全11章完整電子書v0.1.pdf)** | 完整 11 章彙整排版 PDF（約 11.6 MB），適合離線閱讀、列印或平板註記。 |
+| **📄 完整 11 章 PDF 電子書** | **[生物力學_全11章完整電子書V0.2.pdf](./生物力學_全11章完整電子書V0.2.pdf)** | V0.2 完整 11 章彙整排版 PDF（約 11.7 MB，收錄全部 16 張升級版寫實醫學插畫），適合離線閱讀、列印或平板註記。 |
 | **🤖 生物力學 AI 助教技能包（學生解題用）** | **[AI_Skill_Edition/SKILL.md](./AI_Skill_Edition/SKILL.md)** | 從全書 153,240 字元蒸餾精簡 **90.1%** 之純淨 AI Skill（含 11 個分章模組與 JSON 檢核 Schema），可掛載至 Gemini / ChatGPT / Claude / Antigravity。 |
 | **📋 18 週課程大綱** | **[docs/115-2_生物力學_課程大綱.md](./docs/115-2_生物力學_課程大綱.md)** | 含中英文課程簡介、核心能力對照、18 週進度與評量規劃。 |
 | **🛠️ 教師備課建置流程技能包** | **[skills/university-course-ecosystem-builder/](./skills/university-course-ecosystem-builder/)** | 一源多出大學課程教材生態系建置 SOP 與自動化腳本（歡迎教師參考複製）。 |
